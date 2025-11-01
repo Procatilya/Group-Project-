@@ -1,0 +1,272 @@
+body {
+    font-family: 'Segoe UI', cursive;
+    background-color: #1F1F2E;
+    color: #FFD580;
+    margin: 0;
+}
+
+.lodiv {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background-color: #2A2B47;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #FFD580;
+    transition: 0.3s;
+}
+.logo:hover {
+    transform: scale(1.2);
+    border-color: orange;
+}
+
+.lodiv a, .navBtn, .cart {
+    background-color: #44445A;
+    color: #FFD580;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 18px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lodiv a:hover, .navBtn:hover {
+    transform: scale(1.1);
+    background-color: #55557A;
+    box-shadow: 0 5px 10px rgba(255,165,0,0.5);
+}
+
+.Popular {
+    text-align: center;
+    padding: 20px;
+}
+.populartxt, .recipes {
+    color: orange;
+    font-weight: bold;
+}
+.populartxt {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.recipes {
+    font-size: 32px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.popProduct, .popProd {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.prodItems, .prodItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #2A2B47;
+    border-radius: 15px;
+    padding: 15px;
+    transition: 0.3s;
+    text-align: center;
+}
+.prodItems:hover, .prodItem:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,165,0,0.5);
+}
+
+.prodItems img, .prodItem img {
+    width: 100%;
+    max-width: 310px;
+    height: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+.prodItems:hover img {
+    transform: scale(1.05);
+}
+
+.popDesc {
+    font-size: 14px;
+    margin-top: 5px;
+    max-width: 310px;
+}
+
+.recipeBtn,  .addToCart{
+    display: inline-block;
+    background-color: orange;
+    color: #1F1F2E;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.recipeBtn:hover {
+    background-color: #FFD580;
+    color: #1F2035;
+    transform: scale(1.05);
+    box-shadow: 0 5px 10px rgba(255,165,0,0.5);
+}
+
+.addToCart:hover {
+    background-color: #FFD580;
+    color: #1F2035;
+    transform: scale(1.05);
+    box-shadow: 0 5px 10px rgba(255,165,0,0.5);
+}
+
+.addToCart:focus {
+    background-color: rgba(135, 100%, 47%);
+    color: #d1daa4;
+    transform: scale(1.05);
+    box-shadow: 0 5px 10px rgba(0, 255, 128, 0.5);
+}
+
+footer {
+    background-color: #2A2B47;
+    color: #FFD580;
+    text-align: center;
+    padding: 30px;
+}
+.footer-container p:first-of-type {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.footer-facts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.fact {
+    background-color: #1F2035;
+    padding: 10px 15px;
+    border-radius: 10px;
+    max-width: 280px;
+    transition: 0.3s;
+}
+.fact:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255,165,0,0.5);
+}
+
+@media (max-width: 600px) {
+    .prodItem, .prodItems {
+        width: 100%;
+    }
+    .recipes {
+        font-size: 24px;
+    }
+}
+
+.cart-item button {
+    background-color: #0d1b6e;
+    color: white;
+    border: none;
+    padding: 2px 6px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.cart-item button:hover {
+    background-color: #071144;
+}
+
+body.light-theme {
+    background-color: #F5F5F5;
+    color: #333;
+}
+
+body.light-theme .lodiv {
+    background-color: #E0E0E0;
+}
+
+body.light-theme .lodiv a,
+body.light-theme .navBtn,
+body.light-theme .cart {
+    background-color: #CFCFCF;
+    color: #333;
+}
+
+body.light-theme .prodItems,
+body.light-theme .prodItem {
+    background-color: #FFFFFF;
+    color: #333;
+}
+
+body.light-theme .footer-facts .fact {
+    background-color: #E8E8E8;
+    color: #333;
+}
+
+#cart-section {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    width: 300px;
+    background-color: #2A2B47;
+    color: #FFD580;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: translateY(-20px);
+    opacity: 0;
+    display: none;
+    z-index: 1000;
+}
+
+#cart-section.show {
+    display: block;
+    transform: translateY(0);
+    opacity: 1;
+}
+
+#cart-section p, #cartItems {
+    margin: 5px 0;
+}
+
+#themeBtn {
+    background-color: #44445A;
+    color: #FFD580;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#themeBtn:hover {
+    transform: scale(1.1);
+    background-color: #55557A;
+    box-shadow: 0 5px 10px rgba(255,165,0,0.5);
+}
+
+body.light-theme #themeBtn {
+    background-color: #CFCFCF;
+    color: #333;
+}
+
+body.light-theme #themeBtn:hover {
+    background-color: #B0B0B0;
+    color: #111;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+

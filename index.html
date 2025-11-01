@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>FoodLogika</title>
+</head>
+<body>
+    <header>
+        <header>
+    <header>
+    <div class="lodiv">
+        <img class="logo" src="foodlogika1.png" alt="Логотип">
+        <button class="navBtn" onclick="window.location.href='головна.html'">Головна</button>
+        <button class="navBtn" onclick="window.location.href='#menu'">Меню</button>
+        <button class="navBtn" onclick="window.location.href='#facts'">Цікаві Факти</button>
+        <button class="theme" id="themeBtn">🌓 Змінити тему</button>
+    <div class="cart-info">
+    <button class="cart" id="openCartBtn">🛒 Кошик <span id="cartCount">0</span></button>
+    <button class="cart" id="orderBtn">Замовити</button>
+
+    <div class="cart-dropdown" id="cart-section" style="display:none;">
+        <div id="cartItems"></div>
+        <p>Разом: <span id="totalPrice">0</span></p>
+    </div>
+
+</div>
+</div>
+    </div>
+</header>
+
+    </header>
+
+    <main>
+        <div class="Popular">
+            <p class="populartxt">ПОПУЛЯРНЕ👑</p>
+            <div class="popProduct">
+                <div class="prodItems">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Fish_and_chips_blackpool.jpg" alt="">
+                    <p>Chips & Fish</p>
+                    <p class="popDesc">Філе тріски в клярі, картопля фрі, соус тартар</p>
+                </div>
+                <div class="prodItems">
+                    <img src="https://f000.backblazeb2.com/file/recipekit-bucket/20230511103841-beef-wellington.jpg" alt="">
+                    <p>Beef Wellington</p>
+                    <p class="popDesc">Яловичина, гриби, паштет, тісто</p>
+                </div>
+                <div class="prodItems">
+                    <img src="https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/bangers_and_mash_with_80175_16x9.jpg" alt="">
+                    <p>Bangers and Mash</p>
+                    <p class="popDesc">Ковбаски, картопляне пюре, цибульна підлива</p>
+                </div>
+                <div class="prodItems">
+                    <img src="https://stordfkenticomedia.blob.core.windows.net/df-us/rms/media/recipemediafiles/recipe%20images%20and%20files/retail/desktop%20(600x600)/2025/april/2025_retail_simple-shepherds-pie_600x600.webp?ext=.webp" alt="">
+                    <p>Shepherd`s Pie</p>
+                    <p class="popDesc">Фарш із баранини, морква, цибуля, картопляне пюре</p>
+                </div>
+            </div>
+        </div>
+
+        <p class="recipes" id="menu">МЕНЮ🥧</p>
+        <div class="popProd">
+            <div class="prodItem">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Fish_and_chips_blackpool.jpg" alt="Fish and Chips">
+                <p>Fish & Chips</p>
+                <a href="fish_and_chips.html" class="recipeBtn">Опис</a>
+                        <button class="addToCart" data-name="Fish & chips" data-price="150">Додати до кошика - 150 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://stordfkenticomedia.blob.core.windows.net/df-us/rms/media/recipemediafiles/recipe%20images%20and%20files/retail/desktop%20(600x600)/2025/april/2025_retail_simple-shepherds-pie_600x600.webp?ext=.webp" alt="Shepherd’s Pie">
+                <p>Shepherd’s Pie</p>
+                <a href="shepherds_pie.html" class="recipeBtn">Опис</a>
+                <button class="addToCart" data-name="Shepherds pie" data-price="130">Додати до кошика - 130 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://iamafoodblog.b-cdn.net/wp-content/uploads/2019/02/full-english-7355w-2.jpg" alt="English Breakfast">
+                <p>English Breakfast</p>
+                <a href="english_breakfast.html" class="recipeBtn">Опис</a>
+                        <button class="addToCart" data-name="English breakfast" data-price="98">Додати до кошика - 98 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYg0epiXlu_WUgYvEvTvnWtvDO6vwJQ12Srg&s" alt="Yorkshire Pudding">
+                <p>Yorkshire Pudding</p>
+                <a href="yorkshire_pudding.html" class="recipeBtn">Опис</a>
+                        <button class="addToCart" data-name="Yorkshire pudding " data-price="200">Додати до кошика - 200 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/bangers_and_mash_with_80175_16x9.jpg" alt="Bangers and Mash">
+                <p>Bangers and Mash</p>
+                <a href="bangers_and_mash.html" class="recipeBtn">Опис</a>
+                <button class="addToCart" data-name="Bangers & mash" data-price="120">Додати до кошика - 120 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/classic_cornish_pasty_67037_16x9.jpg" alt="Cornish Pasty">
+                <p>Cornish Pasty</p>
+                <a href="cornish_pasty.html" class="recipeBtn">Опис</a>
+                        <button class="addToCart" data-name="Cornish pasty" data-price="95">Додати до кошика - 95 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://f000.backblazeb2.com/file/recipekit-bucket/20230511103841-beef-wellington.jpg" alt="Beef Wellington">
+                <p>Beef Wellington</p>
+                <a href="beef_wellington.html" class="recipeBtn">Опис</a>
+                        <button class="addToCart" data-name="Beef wellington" data-price="250">Додати до кошика - 250 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://images.immediate.co.uk/production/volatile/sites/30/2022/10/Pigs-in-blankets-toad-in-the-hole-22b41df.jpg" alt="Toad in the Hole">
+                <p>Toad in the Hole</p>
+                <a href="toad_in_the_hole.html" class="recipeBtn">Опис</a>
+                        <button class="addToCart" data-name="Toad in the hole" data-price="110">Додати до кошика - 110 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://thishealthytable.com/wp-content/uploads/2024/04/easy-ploughmans-lunch-720x720.jpg" alt="Ploughman’s Lunch">
+                <p>Ploughman’s Lunch</p>
+                <a href="ploughmans_lunch.html" class="recipeBtn">Опис</a>
+                        <button class="addToCart" data-name="Ploughmans lunch" data-price="85">Додати до кошика - 85 грн</button>
+            </div>
+            <div class="prodItem">
+                <img src="https://www.sugarmaplefarmhouse.com/app/uploads/2023-03-02_0021-scaled-e1677801734337.jpg" alt="Scones with Clotted Cream">
+                <p>Scones with Clotted Cream</p>
+                <a href="scones_with_clotted_cream.html" class="recipeBtn">Опис</a>
+                        <button class="addToCart" data-name="Scones with clotted cream" data-price="105">Додати до кошика - 105 грн</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container" id="facts">
+            <p>🍽️ Цікаві факти про страви з нашого меню:</p>
+            <div class="footer-facts">
+                <div class="fact">Fish & Chips – популярне британське блюдо з XIX століття.</div>
+                <div class="fact">Beef Wellington – названо на честь герцога Веллінгтона.</div>
+                <div class="fact">Bangers and Mash – назва "Bangers" через хлопання сосисок при смаженні.</div>
+                <div class="fact">Shepherd’s Pie – традиційно з баранини, "Shepherd" означає "пастух".</div>
+                <div class="fact">English Breakfast – сніданок, що давав енергію робітникам і фермерам.</div>
+                <div class="fact">Yorkshire Pudding – спочатку гарнір до м’яса з підливою.</div>
+                <div class="fact">Cornish Pasty – зручна їжа для шахтарів Корнуолла.</div>
+                <div class="fact">Toad in the Hole – сосиски в тісті, популярні з XVIII століття.</div>
+                <div class="fact">Ploughman’s Lunch – холодна їжа для фермерів прямо на полі.</div>
+                <div class="fact">Scones with Clotted Cream – символ англійського afternoon tea.</div>
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
